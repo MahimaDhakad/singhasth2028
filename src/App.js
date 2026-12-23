@@ -17,7 +17,7 @@ import { LanguageProvider } from './context/LanguageContext';
 function App() {
   return (
      <LanguageProvider>
-    <Router>
+    <Router basename="/singhasth2028">
       <Navbar />
       
       <Routes>

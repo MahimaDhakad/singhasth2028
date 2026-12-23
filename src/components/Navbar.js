@@ -21,9 +21,8 @@ const Navbar = () => {
       <div className="container">
         {/* Logo */}
         <Link className="navbar-brand d-flex align-items-center" to="/" style={{ gap: '18px' }}>
-          <img 
-            src="/images/logo.png" 
-            alt="Singhasth Kumbh Logo" 
+          <img src={`${process.env.PUBLIC_URL}/images/logo.png`}
+            alt="Logo"  
             style={{ 
               height: '125px',       // Logo height
               width: '125px',        // Logo width
